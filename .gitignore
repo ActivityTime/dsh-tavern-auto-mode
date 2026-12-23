@@ -1,0 +1,8 @@
+node_modules/
+*.log
+
+# 发布辅助内容：留在本地供发布时使用，不推送到公开仓库。
+docs/
+scripts/
+*.cmd
+__pycache__/

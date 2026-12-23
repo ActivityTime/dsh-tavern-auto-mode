@@ -1,0 +1,27 @@
+{
+  "name": "dsh-tavern-auto-mode",
+  "version": "1.0.0",
+  "description": "DSH-Tavern 全自动模式：移植 SillyTavern 群聊 Auto Mode 的无人值守自动推进（默认 5 秒间隔、输入框打字即停、可设连续轮数上限）。",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "client": {
+      "platform": "web",
+      "inject": ["tavernUi"]
+    }
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "lib/",
+    "README.md",
+    "LICENSE"
+  ],
+  "license": "MIT"
+}
