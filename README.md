@@ -1,0 +1,1 @@
+# dsh-tavern-auto-mode
